@@ -1,0 +1,396 @@
+{
+  "generatedAt": "2026-07-15T04:25:18.761Z",
+  "screenCount": 1,
+  "screens": {
+    "bba30ebc894d433d9f220910274d6ace": {
+      "screenId": "bba30ebc894d433d9f220910274d6ace",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "block",
+          "classes": [
+            "bg-surface",
+            "border-b",
+            "border-outline-variant",
+            "w-full",
+            "top-0",
+            "z-50"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "aside",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "h-screen",
+            "sticky",
+            "top-0",
+            "bg-surface-container-low",
+            "border-r",
+            "border-outline-variant",
+            "w-64"
+          ],
+          "childCount": 15
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "px-gutter",
+            "py-xl",
+            "max-w-container-max",
+            "mx-auto",
+            "w-full"
+          ],
+          "childCount": 29
+        },
+        {
+          "tag": "footer",
+          "layout": "relative",
+          "classes": [
+            "bg-surface",
+            "border-t",
+            "border-outline-variant",
+            "w-full",
+            "mt-auto",
+            "z-40",
+            "relative"
+          ],
+          "childCount": 3
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "refresh",
+          "classes": [
+            "text-primary",
+            "hover:bg-surface-container",
+            "active:scale-95",
+            "transition-transform",
+            "duration-150",
+            "p-2",
+            "rounded-DEFAULT",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "refresh",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Report Issue",
+          "classes": [
+            "w-full",
+            "py-sm",
+            "px-md",
+            "bg-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "text-primary",
+            "font-body-sm",
+            "text-body-sm",
+            "hover:bg-surface-container",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Status Utility",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Navigation",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "dashboard",
+          "classes": [],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedRoute": "/",
+          "routeInferred": true,
+          "expectedBehavior": "navigate:/"
+        },
+        {
+          "kind": "button",
+          "label": "Services",
+          "classes": [],
+          "icon": "dns",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Incidents",
+          "classes": [],
+          "icon": "warning",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "settings",
+          "classes": [],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedRoute": "/settings",
+          "routeInferred": true,
+          "expectedBehavior": "navigate:/settings"
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 Status Utility. All systems operational.",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Documentation",
+          "href": "#",
+          "classes": [
+            "hover:text-primary",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "API Reference",
+          "href": "#",
+          "classes": [
+            "hover:text-primary",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "hover:text-primary",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "refresh",
+        "dashboard",
+        "dns",
+        "warning",
+        "settings",
+        "check_circle"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCDhfEunSmq2ynIWqVVKvctdPRIMrW-CEazfRvekZ3mBQamzxzK3gPn9Pp3tnHnRXpjCxaZhXEmRHCru0sUljUxDRS9e3XSg2ZWbfeVVUoDvcYaRpRRhfvFPtsSc8RDBa7BNHW8eaj-5lcu8q_De4",
+          "alt": "A clean, minimalist abstract avatar image representing a system administrator in a high-tech corporate environment. The image uses sharp geometric shapes with subtle shades of grayscale and stark white to match a light-mode utilitarian aesthetic. Professional, calm, and objective."
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {},
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter",
+        "JetBrains Mono"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Documentation",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "API Reference",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "refresh",
+          "icon": "refresh",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Report Issue",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Status Utility",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Navigation",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "action": "navigate",
+          "route": "/",
+          "expectedBehavior": "navigate:/"
+        },
+        {
+          "kind": "button",
+          "label": "Services",
+          "icon": "dns",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Incidents",
+          "icon": "warning",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "settings",
+          "icon": "settings",
+          "action": "navigate",
+          "route": "/settings",
+          "expectedBehavior": "navigate:/settings"
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 Status Utility. All systems operational.",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Status Utility",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "refresh",
+          "icon": "refresh",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Navigation",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "Services",
+          "icon": "dns",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "Incidents",
+          "icon": "warning",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "settings",
+          "icon": "settings",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "© 2024 Status Utility. All systems operational.",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Documentation",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "API Reference",
+          "icon": null,
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": null,
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Status Utility - Dashboard"
+    }
+  }
+}
